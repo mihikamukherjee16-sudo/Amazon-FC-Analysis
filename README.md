@@ -1,4 +1,4 @@
-# Amazon-FC-Analysis
+
 # Amazon FC Employee Sentiment & Topic Analysis
  
 An analysis pipeline examining employee sentiment and thematic concerns at Amazon Fulfillment Centers, drawing on employee reviews and discussion data scraped from Reddit and YouTube. The project combines topic modeling and sentiment analysis with statistical testing to surface and validate specific workplace themes — including standout findings around bereavement leave and pregnancy accommodations.
